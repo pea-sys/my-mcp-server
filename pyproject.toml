@@ -8,7 +8,7 @@ dependencies = [
     "aiohttp>=3.13.3",
     "mcp[all,cli,server]>=1.25.0",
     "pydantic>=2.12.5",
-    "python-dotenv>=1.2.1",
+    "python-dotenv>=1.2.2",
 ]
 
 [tool.coverage.run]
